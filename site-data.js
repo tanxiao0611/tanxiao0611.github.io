@@ -22,18 +22,6 @@ window.siteData = {
     detail:
       "Oral presentation for CHARGE",
   },
-        {
-    date: "November 2026",
-    title: "ACM SIGDA Student Travel Grant",
-    detail:
-      "travel reimbursement for ICCAD'26",
-  },
-    {
-    date: "September 2026",
-    title: "Phi Beta Kappa Induction",
-    detail:
-      "Inducted into PBK",
-  },
   {
     date: "September 2026",
     title: "Featured by UNC CS",
@@ -81,28 +69,31 @@ window.siteData = {
          "Xiao Tan, Cynthia Sturton.",
      },
   ],
-  experience: [
+  awards: [
     {
-      role: "Undergraduate Research Assistant ",
-      organization: "Hardware Security Lab @ UNC",
-      period: "January 2025 - Present",
-      detail:
-        "Advised by Professor Cynthia Sturton.",
+      title: "CRA Undergraduate Research Award — Honorable Mention",
+      date: "December 2026",
     },
     {
-      role: "Undergraduate Teaching Assistant ",
-      organization: "UNC-Chapel Hill Department of Computer Science",
-      period: "June 2025 - December 2025",
-      detail:
-        "UTA for COMP 301 (Object-Oriented Programming & Design Patterns). Summer & Fall 2025. ",
+      title: "ACM Student Research Competition @ ICCAD — First Place (Undergraduate Category)",
+      date: "November 2026",
     },
     {
-      role: "Student Assistant - Walk-in Services ",
-      organization: "UNC-Chapel Hill ITS Service Desk ",
-      period: "June 2025 - December 2025",
-      detail:
-        "Diagnosed and resolved technical support tickets across hardware, software, and network issues. ",
-    }
+      title: "ACM SIGDA Student Travel Grant",
+      date: "November 2026",
+    },
+    {
+      title: "Phi Beta Kappa",
+      date: "September 2026",
+    },
+    {
+      title: "UNC Summer Undergraduate Research Fellowship (SURF)",
+      date: "March 2026",
+    },
+    {
+      title: "Dean’s List — Every Semester",
+      date: "2023 Fall - 2026 Fall"
+    },
   ],
   life: {
   title: "Life Outside CS",
@@ -131,12 +122,7 @@ window.siteData = {
       detail:
         "Before I wrote my first-ever `Hello, world!` in UNC's COMP 110, I was a book lover who wrote countless book reviews, poems, and prose pieces. I am broadly interested in novels, especially modernist and postmodernist literature, with the exception of sci-fi and fantasy. I also have some focused interests in American literature, particularly the Beat Generation, as well as Chinese literature and Japanese literature, mostly through Chinese translations.",
       page: "books.html",
-    },
-    {
-      title: "What's More?",
-      detail:
-        "F1 audience / Mountain person / Alternative music lover",
-    },
+    }
   ],
 },
   books: {

@@ -37,7 +37,7 @@ function highlightName(text, name) {
 }
 
 function renderHomePage(data) {
-  const { profile, researchInterests, publications, experience } = data;
+  const { profile, researchInterests, publications, awards } = data;
 
   setText("name", profile.name);
   setText("about-detail", profile.about);
@@ -71,19 +71,20 @@ function renderHomePage(data) {
     });
   }
 
-  const experienceList = document.getElementById("experience-list");
-  if (experienceList) {
-    experience.forEach((item) => {
+  const awardsList = document.getElementById("awards-list");
+  if (awardsList) {
+    awards.forEach((item) => {
       const article = createElement("article", "stack-item");
       const head = createElement("div", "item-head");
-      const copy = document.createElement("div");
-      copy.appendChild(createElement("h3", "", item.role));
-      copy.appendChild(createElement("p", "subtitle", item.organization));
-      head.appendChild(copy);
-      head.appendChild(createElement("p", "item-meta", item.period));
+      head.appendChild(createElement("h3", "", item.title));
+      if (item.date) {
+        head.appendChild(createElement("p", "item-meta", item.date));
+      }
       article.appendChild(head);
-      article.appendChild(createElement("p", "", item.detail));
-      experienceList.appendChild(article);
+      if (item.detail) {
+        article.appendChild(createElement("p", "", item.detail));
+      }
+      awardsList.appendChild(article);
     });
   }
 }
