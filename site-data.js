@@ -71,7 +71,7 @@ window.siteData = {
   ],
   awards: [
     {
-      title: "CRA Undergraduate Research Award — Honorable Mention",
+      title: "CRA Outstanding Undergraduate Researcher Award — Honorable Mention",
       date: "December 2026",
     },
     {
